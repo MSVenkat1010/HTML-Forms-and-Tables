@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Forms and Tables</title>
+</head>
+<body>
+
+  <h1>HTML Forms and Tables</h1>
+
+  <!-- 1. Table -->
+  <h2>Fruits</h2>
+  <table border="1" cellpadding="8" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Color</th>
+        <th>Taste</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Mango</td>
+        <td>Yellow</td>
+        <td>Sweet</td>
+      </tr>
+      <tr>
+        <td>Lemon</td>
+        <td>Yellow</td>
+        <td>Sour</td>
+      </tr>
+      <tr>
+        <td>Grapes</td>
+        <td>Green</td>
+        <td>Sweet and tangy</td>
+      </tr>
+      <tr>
+        <td>Bitter Gourd</td>
+        <td>Green</td>
+        <td>Bitter</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- 2. Unordered list -->
+  <h2>Places I Want to Visit</h2>
+  <ul>
+    <li>Lakshadweep - clear lagoons and coral reefs</li>
+    <li>Auli - snow slopes in the Himalayas</li>
+    <li>Hampi - ancient ruins and boulder landscapes</li>
+    <li>Coorg - coffee estates and misty hills</li>
+    <li>Ladakh - high mountain passes and monasteries</li>
+  </ul>
+
+  <!-- 3. Ordered list -->
+  <h2>How to Make Masala Chai</h2>
+  <ol>
+    <li>Boil a cup of water with crushed ginger and cardamom.</li>
+    <li>Add tea leaves and let it simmer for 2 minutes.</li>
+    <li>Pour in milk and add sugar to taste.</li>
+    <li>Bring it to a boil, then strain into a cup.</li>
+  </ol>
+
+  <!-- 4 & 5. Form with validation -->
+  <h2>Sign Up</h2>
+  <form action="#" method="post">
+
+    <p>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" minlength="3" maxlength="50" required>
+    </p>
+
+    <p>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+    </p>
+
+    <fieldset>
+      <legend>Gender:</legend>
+      <input type="radio" id="male" name="gender" value="male" required>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="other">
+      <label for="other">Other</label>
+    </fieldset>
+
+    <p>
+      <label for="age">Age range:</label>
+      <select id="age" name="age" required>
+        <option value="">-- Select --</option>
+        <option value="18-24">18-24</option>
+        <option value="25-34">25-34</option>
+        <option value="35-44">35-44</option>
+        <option value="45-54">45-54</option>
+        <option value="55+">55+</option>
+      </select>
+    </p>
+
+    <p>
+      <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+      <label for="newsletter">Subscribe to the newsletter</label>
+    </p>
+
+    <button type="submit">Submit</button>
+  </form>
+
+</body>
+</html>
